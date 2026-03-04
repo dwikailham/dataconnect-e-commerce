@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "admin",
+      "password": "admin123",
+      "name": "Administrator",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "username": "customer1",
+      "password": "password",
+      "name": "Dwika Ilham",
+      "role": "customer"
+    }
+  ],
+  "packages": [
+    {
+      "name": "Hemat 1GB",
+      "data_amount": "1 GB",
+      "price": "1000000",
+      "validity": "3 Days",
+      "description": "Paket hemat untuk kebutuhan mendesak.",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Super 10GB",
+      "data_amount": "10 GB",
+      "price": 50000,
+      "validity": "30 Days",
+      "description": "Paket super untuk penggunaan harian."
+    },
+    {
+      "id": "3",
+      "name": "Ultra 50GB",
+      "data_amount": "50 GB",
+      "price": 150000,
+      "validity": "30 Days",
+      "description": "Paket ultra untuk streaming tanpa batas."
+    }
+  ],
+  "transactions": [
+    {
+      "id": "1",
+      "userId": "2",
+      "packageId": "2",
+      "amount": 50000,
+      "timestamp": "2026-03-02T23:34:58.000Z",
+      "package_name": "Super 10GB",
+      "data_amount": "10 GB",
+      "user_name": "Dwiki Ilham"
+    }
+  ]
+}
